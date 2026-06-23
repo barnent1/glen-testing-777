@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --foreground: #e5e7eb;
+  --accent: #ef4444; /* Racing Red */
+  --accent-hover: #dc2626;
+  --industrial-gray-dark: #1f2937;
+  --industrial-gray-light: #4b5563;
+  --metallic-silver: #9ca3af;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-industrial-dark: var(--industrial-gray-dark);
+  --color-industrial-light: var(--industrial-gray-light);
+  --color-metallic: var(--metallic-silver);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+}
