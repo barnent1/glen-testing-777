@@ -63,7 +63,7 @@ export default function ContactSection() {
                   <input 
                     required 
                     type="email" 
-                    className="w-full bg-industrial-gray-light text-foreground px-4 py-3 text-sm focus:outline-none focus:ring-none focus:ring-accent" 
+                    className="w-full bg-industrial-gray-light text-foreground px-4 py-3 text-sm focus:outline-none focus:ring-1 focus:ring-accent" 
                     placeholder="john@example.com"
                   />
                 </div>
