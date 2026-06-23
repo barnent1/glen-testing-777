@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Hero from "@/components/Hero";
 
 export default function HomePage() {
@@ -14,19 +15,19 @@ export default function HomePage() {
                 <h2 className="text-3xl lg:text-4xl mb-2">Featured Categories</h2>
                 <div className="h-1 w-20 bg-accent" />
               </div>
-              <a href="#" className="text-accent font-bold uppercase text-sm hover:underline">View All Catalog &rarr;</a>
+              <Link href="/catalog" className="text-accent font-bold uppercase text-sm hover:underline">View All Catalog &rarr;</Link>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { name: 'Engine & Drivetrain', desc: 'Pistons, cams, and cranks' },
-                { name: 'Braking Systems', desc: 'Rotors, pads, and calipers' },
-                { name: 'Suspension', desc: 'Coilovers, bushings, and arms' },
-                { name: 'Electrical', desc: 'ECUs, wiring, and sensors' },
+                { name: 'Engine & Drivetrain', desc: 'Pistons, cams, and cranks', href: '/category/engine' },
+                { name: 'Braking Systems', desc: 'Rotors, pads, and calipers', href: '/category/braking' },
+                { name: 'Suspension', desc: 'Coilovers, bushings, and arms', href: '/category/suspension' },
+                { name: 'Electrical', desc: 'ECUs, wiring, and sensors', href: '/category/electrical' },
               ].map((cat) => (
-                <div key={cat.name} className="group bg-industrial-dark p-8 border-l-4 border-transparent hover:border-accent transition-all cursor-pointer">
+                <Link key={cat.name} href={cat.href} className="group bg-industrial-dark p-8 border-l-4 border-transparent hover:border-accent transition-all cursor-pointer">
                   <h3 className="text-xl mb-2 group-hover:text-accent transition-colors">{cat.name}</h3>
                   <p className="text-metallic text-sm">{cat.desc}</p>
-                </div>
+                </Link>
               ))}
             </div>
           </div>
@@ -102,7 +103,7 @@ export default function HomePage() {
                 <div className="w-8 h-8 bg-accent rounded-sm flex items-center justify-center font-black text-background text-lg">
                   AP
                 </div>
-                <span className="text-lg font-black tracking-tighter uppercase">Auto<span className="text-accent">Parts</span> Pro</span>
+                <Link href="/" className="text-lg font-black tracking-tighter uppercase">Auto<span className="text-accent">Parts</span> Pro</Link>
               </div>
               <p className="text-metallic text-sm leading-relaxed">
                 Precision engineering for the modern automotive enthusiast. High-performance parts for those who refuse to compromise.
@@ -111,19 +112,19 @@ export default function HomePage() {
             <div>
               <h4 className="font-bold uppercase mb-6 text-accent">Shop</h4>
               <ul className="space-y-4 text-sm text-metallic">
-                <li><a href="#" className="hover:text-foreground transition-colors">All Parts</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">New Arrivals</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Clearance</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Brands</a></li>
+                <li><Link href="/parts" className="hover:text-foreground transition-colors">All Parts</Link></li>
+                <li><Link href="/new-arrivals" className="hover:text-foreground transition-colors">New Arrivals</Link></li>
+                <li><Link href="/clearance" className="hover:text-foreground transition-colors">Clearance</Link></li>
+                <li><Link href="/brands" className="hover:text-foreground transition-colors">Brands</Link></li>
               </ul>
             </div>
             <div>
               <h4 className="font-bold uppercase mb-6 text-accent">Support</h4>
               <ul className="space-y-4 text-sm text-metallic">
-                <li><a href="#" className="hover:text-foreground transition-colors">Shipping Policy</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Returns</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">FAQ</a></li>
-                <li><a href="#" className="hover:text-foreground transition-colors">Contact</a></li>
+                <li><Link href="/shipping" className="hover:text-foreground transition-colors">Shipping Policy</Link></li>
+                <li><Link href="/returns" className="hover:text-foreground transition-colors">Shipping Policy</Link></li>
+                <li><Link href="/faq" className="hover:text-foreground transition-colors">FAQ</Link></li>
+                <li><Link href="/contact" className="hover:text-foreground transition-colors">Contact</Link></li>
               </ul>
             </div>
             <div>
